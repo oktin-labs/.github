@@ -41,10 +41,10 @@
       Independent systems lab building small, fast, private AI infrastructure in Rust.
     </text>
 
-    <!-- Focus Pillars -->
+    <!-- Focus Areas -->
     <g transform="translate(2, 120)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
       <rect x="0" y="0" width="142" height="30" rx="15" fill="#141A1F" stroke="#2A333C" stroke-width="1"/>
-      <text x="71" y="19" text-anchor="middle" fill="#F3EFE9">PURE RUST</text>
+      <text x="71" y="19" text-anchor="middle" fill="#F3EFE9">RUST RUNTIME</text>
 
       <rect x="154" y="0" width="174" height="30" rx="15" fill="#141A1F" stroke="#2A333C" stroke-width="1"/>
       <text x="241" y="19" text-anchor="middle" fill="#F3EFE9">PRIVACY BY DEFAULT</text>
