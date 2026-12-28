@@ -16,7 +16,7 @@ We build small, fast, bloat-free open-source AI inference engines in Rust with n
 - **Easy to embed:** CLI (`--json`), Rust SDK (`oktin-engine`), 8-symbol C-ABI (`oktin-ffi`, `773 KiB`), and optional OpenAI/Anthropic HTTP/SSE gateway (`oktin-edge`, `465 KiB`).
 - **v0.1.4 highlights:** CUDA `embed`/`rerank`/`classify` + bidirectional encoders (`BERT`/`RoBERTa`/`XLM-R`/`BGE-M3`), Gated DeltaNet (`Qwen3.5`) linear attention (`O(1)` state + live RTX 3050 kernel parity), Fast-TurboQuant FWHT `i8` KV & `--memory-guard`, `BitNet b1.58`, pure-Rust RFC 1951 PNG & Whisper layers, `oktin-edge` parity (`/v1/completions`, `/v1/responses`, `/tokenize`, `/detokenize`, `/v1/audio/transcriptions`), Windows HIP/ROCm RDNA 1–4 support, and `qwen3-1.7b` CUDA `142.97 tok/s` median.
 - **v0.1.3 highlights:** Mini-LLM-BLAS CUDA prefill kernels (`1.86×–4.80×` faster Q4 DP4A prefill), thermal-aware `cudaDeviceScheduleBlockingSync` & Elastic Governor (laptop CPU temps lowered `13–27 °C`), `oktin doctor --reprobe --json`, deterministic CycloneDX 1.5 SBOM, and SLSA build provenance.
-- **License:** Dual-licensed under **`Apache-2.0 OR MIT`**.
+- **License:** Licensed under **`Apache-2.0`**.
 
 ## Quick Links
 
