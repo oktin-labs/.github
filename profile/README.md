@@ -1,5 +1,5 @@
 <p>
-  <img src="https://raw.githubusercontent.com/oktin-labs/.github/main/profile/oktin-labs-banner.svg?v=0.1.4.3" width="100%" alt="Oktin Labs" />
+  <img src="https://raw.githubusercontent.com/oktin-labs/.github/main/profile/oktin-labs-banner.svg?v=0.1.4.3-light" width="100%" alt="Oktin Labs" />
 </p>
 
 # Oktin Labs
