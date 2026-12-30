@@ -25,4 +25,4 @@ We build small, fast, bloat-free open-source AI inference engines in Rust with n
 - [Repository & docs](https://github.com/oktin-labs/oktin)
 - [Pre-built releases](https://github.com/oktin-labs/oktin/releases)
 - [Community Discussions](https://github.com/oktin-labs/oktin/discussions)
-- [Sponsor Oktin Labs](https://github.com/sponsors/oktin-labs)
+- [Sponsor Oktin Labs](https://github.com/sponsors/alifakbxr)
